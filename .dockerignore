@@ -18,6 +18,7 @@ tests/
 # Fichiers de documentation
 README.md
 *.md
+captures/
 
 # Fichiers de Docker
 Dockerfile
