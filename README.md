@@ -20,3 +20,9 @@ docker stop mon-conteneur && docker rm mon-conteneur
 ![Vérification Dockerfile et app](captures/01-verification-dockerfile-app.png)
 
 > **Remarque :** Docker Desktop n'était pas démarré sur ce poste lors de la génération. Les étapes `docker build`, `docker run` et `docker images` doivent être lancées une fois Docker Desktop démarré.
+
+## Captures GitHub réelles
+
+**Page principale du dépôt GitHub.**
+
+![Dépôt GitHub](captures/02-github-repo.png)
